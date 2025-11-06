@@ -1,0 +1,1299 @@
+{
+  "5f8c1b2e-9d6a-4f4f-9e5c-2c6e9d5b1a01": {
+    "sku": "5f8c1b2e-9d6a-4f4f-9e5c-2c6e9d5b1a01",
+    "name": "Short red dress",
+    "description": "Gently worn short red dress with a flared skirt and lightweight fabric.",
+    "tags": [
+      "clothing",
+      "dress",
+      "red"
+    ],
+    "price": 18.5,
+    "imageUrl": "/assets/5f8c1b2e-9d6a-4f4f-9e5c-2c6e9d5b1a01.jpg",
+    "postedAt": "2025-11-01T13:00:00.000Z"
+  },
+  "9c3e7d44-0b9f-49b3-8e0d-4b732e2e2a02": {
+    "sku": "9c3e7d44-0b9f-49b3-8e0d-4b732e2e2a02",
+    "name": "Crystal serving bowl",
+    "description": "Vintage crystal serving bowl with faceted sides and minor wear marks.",
+    "tags": [
+      "kitchen",
+      "crystal",
+      "bowl"
+    ],
+    "price": 24,
+    "imageUrl": "/assets/9c3e7d44-0b9f-49b3-8e0d-4b732e2e2a02.jpg",
+    "postedAt": "2025-10-30T17:00:00.000Z"
+  },
+  "d1d9d4f6-02e7-4d73-8f5d-8f5c21d3ba03": {
+    "sku": "d1d9d4f6-02e7-4d73-8f5d-8f5c21d3ba03",
+    "name": "Assorted color candles set",
+    "description": "Bundle of six small assorted color candles, lightly used for decor.",
+    "tags": [
+      "decor",
+      "candles",
+      "assorted"
+    ],
+    "price": 6.75,
+    "imageUrl": "/assets/d1d9d4f6-02e7-4d73-8f5d-8f5c21d3ba03.jpg",
+    "postedAt": "2025-11-07T19:00:00.000Z"
+  },
+  "e6f0a3c2-3b11-4e21-9c3f-1d44c3d2aa04": {
+    "sku": "e6f0a3c2-3b11-4e21-9c3f-1d44c3d2aa04",
+    "name": "Steel mixing whisk",
+    "description": "Used stainless steel mixing whisk, sturdy and clean.",
+    "tags": [
+      "kitchen",
+      "utensil",
+      "steel"
+    ],
+    "price": 3.25,
+    "imageUrl": "/assets/e6f0a3c2-3b11-4e21-9c3f-1d44c3d2aa04.jpg",
+    "postedAt": "2025-11-06T02:00:00.000Z"
+  },
+  "b8e23c54-4cc8-45b1-8d2f-7a9f61c3bb05": {
+    "sku": "b8e23c54-4cc8-45b1-8d2f-7a9f61c3bb05",
+    "name": "Wooden picture frame",
+    "description": "Light oak wooden picture frame for 5x7 photos, minor scuffs.",
+    "tags": [
+      "decor",
+      "frame",
+      "wood"
+    ],
+    "price": 4.5,
+    "imageUrl": "/assets/b8e23c54-4cc8-45b1-8d2f-7a9f61c3bb05.jpg",
+    "postedAt": "2025-11-05T08:00:00.000Z"
+  },
+  "c4f15e67-7d9a-4d0e-9f2e-2e6f3d2ebc06": {
+    "sku": "c4f15e67-7d9a-4d0e-9f2e-2e6f3d2ebc06",
+    "name": "Pair of ceramic mugs",
+    "description": "Two mismatched ceramic mugs with floral patterns, no chips.",
+    "tags": [
+      "kitchen",
+      "ceramic",
+      "mugs"
+    ],
+    "price": 5,
+    "imageUrl": "/assets/c4f15e67-7d9a-4d0e-9f2e-2e6f3d2ebc06.jpg",
+    "postedAt": "2025-11-07T17:00:00.000Z"
+  },
+  "14a72d80-5fd1-4b8c-8d9f-1c2d5e7fad07": {
+    "sku": "14a72d80-5fd1-4b8c-8d9f-1c2d5e7fad07",
+    "name": "Vintage pocket watch",
+    "description": "Old brass pocket watch, not tested for timekeeping, decorative.",
+    "tags": [
+      "vintage",
+      "accessory",
+      "watch"
+    ],
+    "price": 32,
+    "imageUrl": "/assets/14a72d80-5fd1-4b8c-8d9f-1c2d5e7fad07.jpg",
+    "postedAt": "2025-11-03T05:00:00.000Z"
+  },
+  "f3b4a5d2-6c21-4e3b-9f5a-3d2f6a7cbc08": {
+    "sku": "f3b4a5d2-6c21-4e3b-9f5a-3d2f6a7cbc08",
+    "name": "Beaded costume necklace",
+    "description": "Colorful bead costume necklace with clasp, lightly worn.",
+    "tags": [
+      "jewelry",
+      "beaded",
+      "costume"
+    ],
+    "price": 7.25,
+    "imageUrl": "/assets/f3b4a5d2-6c21-4e3b-9f5a-3d2f6a7cbc08.jpg",
+    "postedAt": "2025-11-07T06:00:00.000Z"
+  },
+  "7d2f4b61-8e3a-4c5d-9f7e-5a2c4d6eab09": {
+    "sku": "7d2f4b61-8e3a-4c5d-9f7e-5a2c4d6eab09",
+    "name": "Small glass vase",
+    "description": "Clear glass bud vase suitable for single stem flowers.",
+    "tags": [
+      "decor",
+      "vase",
+      "glass"
+    ],
+    "price": 3,
+    "imageUrl": "/assets/7d2f4b61-8e3a-4c5d-9f7e-5a2c4d6eab09.jpg",
+    "postedAt": "2025-11-01T21:00:00.000Z"
+  },
+  "a5c1d3e4-9f6b-4a7d-8c2e-7d5f1b3cda10": {
+    "sku": "a5c1d3e4-9f6b-4a7d-8c2e-7d5f1b3cda10",
+    "name": "Foldable canvas tote",
+    "description": "Reusable foldable canvas tote bag with light wear on straps.",
+    "tags": [
+      "accessory",
+      "bag",
+      "canvas"
+    ],
+    "price": 4,
+    "imageUrl": "/assets/a5c1d3e4-9f6b-4a7d-8c2e-7d5f1b3cda10.jpg",
+    "postedAt": "2025-10-29T09:00:00.000Z"
+  },
+  "2b7d9f61-0c3a-4e5f-9d7e-1f2c3d4eeb11": {
+    "sku": "2b7d9f61-0c3a-4e5f-9d7e-1f2c3d4eeb11",
+    "name": "Hand painted ceramic plate",
+    "description": "Decorative hand painted ceramic plate with floral motif.",
+    "tags": [
+      "ceramic",
+      "decor",
+      "plate"
+    ],
+    "price": 9.5,
+    "imageUrl": "/assets/2b7d9f61-0c3a-4e5f-9d7e-1f2c3d4eeb11.jpg",
+    "postedAt": "2025-11-07T00:00:00.000Z"
+  },
+  "5e6f7a8b-9c0d-4e1f-8a2b-3c4d5e6fab12": {
+    "sku": "5e6f7a8b-9c0d-4e1f-8a2b-3c4d5e6fab12",
+    "name": "Set of paperback mystery books",
+    "description": "Bundle of four used mystery paperback books with creased spines.",
+    "tags": [
+      "books",
+      "mystery",
+      "paperback"
+    ],
+    "price": 12,
+    "imageUrl": "/assets/5e6f7a8b-9c0d-4e1f-8a2b-3c4d5e6fab12.jpg",
+    "postedAt": "2025-11-08T00:00:00.000Z"
+  },
+  "8c9d0e1f-2a3b-4c5d-9e7f-1a2b3c4ddb13": {
+    "sku": "8c9d0e1f-2a3b-4c5d-9e7f-1a2b3c4ddb13",
+    "name": "Striped cotton scarf",
+    "description": "Soft striped cotton scarf, lightweight and frayed ends.",
+    "tags": [
+      "clothing",
+      "scarf",
+      "cotton"
+    ],
+    "price": 5.25,
+    "imageUrl": "/assets/8c9d0e1f-2a3b-4c5d-9e7f-1a2b3c4ddb13.jpg",
+    "postedAt": "2025-11-06T00:00:00.000Z"
+  },
+  "3a4b5c6d-7e8f-4a1b-9c2d-5e6f7a8cbc14": {
+    "sku": "3a4b5c6d-7e8f-4a1b-9c2d-5e6f7a8cbc14",
+    "name": "Decorative wall mirror",
+    "description": "Small rectangular wall mirror with ornate plastic frame.",
+    "tags": [
+      "decor",
+      "mirror",
+      "wall"
+    ],
+    "price": 14,
+    "imageUrl": "/assets/3a4b5c6d-7e8f-4a1b-9c2d-5e6f7a8cbc14.jpg",
+    "postedAt": "2025-11-05T00:00:00.000Z"
+  },
+  "6d7e8f9a-0b1c-4d2e-9f3a-4b5c6d7eac15": {
+    "sku": "6d7e8f9a-0b1c-4d2e-9f3a-4b5c6d7eac15",
+    "name": "Pair of wool mittens",
+    "description": "Hand knit wool mittens in gray with minor pilling.",
+    "tags": [
+      "clothing",
+      "mittens",
+      "wool"
+    ],
+    "price": 6,
+    "imageUrl": "/assets/6d7e8f9a-0b1c-4d2e-9f3a-4b5c6d7eac15.jpg",
+    "postedAt": "2025-10-31T05:00:00.000Z"
+  },
+  "9f0a1b2c-3d4e-4f5a-8b6c-7d8e9fabd016": {
+    "sku": "9f0a1b2c-3d4e-4f5a-8b6c-7d8e9fabd016",
+    "name": "Framed landscape print",
+    "description": "Small framed landscape print under glass, ready to hang.",
+    "tags": [
+      "decor",
+      "print",
+      "landscape"
+    ],
+    "price": 11,
+    "imageUrl": "/assets/9f0a1b2c-3d4e-4f5a-8b6c-7d8e9fabd016.jpg",
+    "postedAt": "2025-11-07T03:00:00.000Z"
+  },
+  "1b2c3d4e-5f6a-4b7c-8d9e-0f1a2b3cde17": {
+    "sku": "1b2c3d4e-5f6a-4b7c-8d9e-0f1a2b3cde17",
+    "name": "Ceramic flower pot",
+    "description": "Medium white ceramic flower pot with drainage hole.",
+    "tags": [
+      "garden",
+      "ceramic",
+      "pot"
+    ],
+    "price": 7.75,
+    "imageUrl": "/assets/1b2c3d4e-5f6a-4b7c-8d9e-0f1a2b3cde17.jpg",
+    "postedAt": "2025-10-29T18:00:00.000Z"
+  },
+  "4e5f6a7b-8c9d-4e0f-9a1b-2c3d4e5eef18": {
+    "sku": "4e5f6a7b-8c9d-4e0f-9a1b-2c3d4e5eef18",
+    "name": "Vintage metal tin",
+    "description": "Decorative vintage metal storage tin with worn finish.",
+    "tags": [
+      "vintage",
+      "storage",
+      "metal"
+    ],
+    "price": 8.25,
+    "imageUrl": "/assets/4e5f6a7b-8c9d-4e0f-9a1b-2c3d4e5eef18.jpg",
+    "postedAt": "2025-11-04T18:00:00.000Z"
+  },
+  "7a8b9c0d-1e2f-4a3b-9c4d-5e6f7a8faf19": {
+    "sku": "7a8b9c0d-1e2f-4a3b-9c4d-5e6f7a8faf19",
+    "name": "Pair of brass bookends",
+    "description": "Solid brass bookends shaped like shells, aged patina.",
+    "tags": [
+      "decor",
+      "bookends",
+      "brass"
+    ],
+    "price": 26,
+    "imageUrl": "/assets/7a8b9c0d-1e2f-4a3b-9c4d-5e6f7a8faf19.png",
+    "postedAt": "2025-11-04T13:00:00.000Z"
+  },
+  "0d1e2f3a-4b5c-4d6e-8f7a-8b9c0d1eaa20": {
+    "sku": "0d1e2f3a-4b5c-4d6e-8f7a-8b9c0d1eaa20",
+    "name": "Small wooden jewelry box",
+    "description": "Wooden jewelry box with hinged lid and velvet lining inside.",
+    "tags": [
+      "storage",
+      "wood",
+      "jewelry"
+    ],
+    "price": 13.5,
+    "imageUrl": "/assets/0d1e2f3a-4b5c-4d6e-8f7a-8b9c0d1eaa20.jpg",
+    "postedAt": "2025-11-01T19:00:00.000Z"
+  },
+  "2f3a4b5c-6d7e-4f8a-9b0c-1d2e3f4abb21": {
+    "sku": "2f3a4b5c-6d7e-4f8a-9b0c-1d2e3f4abb21",
+    "name": "Glass measuring cup",
+    "description": "One cup size glass measuring vessel with printed markings.",
+    "tags": [
+      "kitchen",
+      "glass",
+      "measure"
+    ],
+    "price": 4,
+    "imageUrl": "/assets/2f3a4b5c-6d7e-4f8a-9b0c-1d2e3f4abb21.jpg",
+    "postedAt": "2025-11-05T10:00:00.000Z"
+  },
+  "5c6d7e8f-9a0b-4c1d-8e2f-3a4b5c6cac22": {
+    "sku": "5c6d7e8f-9a0b-4c1d-8e2f-3a4b5c6cac22",
+    "name": "Beige linen table runner",
+    "description": "Neutral beige linen table runner with slight wrinkling.",
+    "tags": [
+      "decor",
+      "linen",
+      "table"
+    ],
+    "price": 9,
+    "imageUrl": "/assets/5c6d7e8f-9a0b-4c1d-8e2f-3a4b5c6cac22.jpg",
+    "postedAt": "2025-11-03T03:00:00.000Z"
+  },
+  "8f9a0b1c-2d3e-4f5a-9b6c-7d8e9f0cad23": {
+    "sku": "8f9a0b1c-2d3e-4f5a-9b6c-7d8e9f0cad23",
+    "name": "Metal candle holder",
+    "description": "Black metal single candle holder with circular base.",
+    "tags": [
+      "decor",
+      "candle",
+      "metal"
+    ],
+    "price": 5.5,
+    "imageUrl": "/assets/8f9a0b1c-2d3e-4f5a-9b6c-7d8e9f0cad23.jpg",
+    "postedAt": "2025-10-30T13:00:00.000Z"
+  },
+  "1c2d3e4f-5a6b-4c7d-8e9f-0a1b2c3caa24": {
+    "sku": "1c2d3e4f-5a6b-4c7d-8e9f-0a1b2c3caa24",
+    "name": "Handwoven basket",
+    "description": "Small handwoven reed basket for countertop storage.",
+    "tags": [
+      "storage",
+      "basket",
+      "woven"
+    ],
+    "price": 6.25,
+    "imageUrl": "/assets/1c2d3e4f-5a6b-4c7d-8e9f-0a1b2c3caa24.jpg",
+    "postedAt": "2025-11-04T07:00:00.000Z"
+  },
+  "4f5a6b7c-8d9e-4f0a-9b1c-2d3e4f5dbb25": {
+    "sku": "4f5a6b7c-8d9e-4f0a-9b1c-2d3e4f5dbb25",
+    "name": "Decorative ceramic owl",
+    "description": "Painted ceramic owl figurine with bright colors.",
+    "tags": [
+      "decor",
+      "figurine",
+      "owl"
+    ],
+    "price": 8.75,
+    "imageUrl": "/assets/4f5a6b7c-8d9e-4f0a-9b1c-2d3e4f5dbb25.jpg",
+    "postedAt": "2025-11-07T06:00:00.000Z"
+  },
+  "7b8c9d0e-1f2a-4b3c-9d4e-5f6a7b8ecc26": {
+    "sku": "7b8c9d0e-1f2a-4b3c-9d4e-5f6a7b8ecc26",
+    "name": "Pair of lace curtains",
+    "description": "Two sheer lace curtain panels with floral pattern.",
+    "tags": [
+      "decor",
+      "curtains",
+      "lace"
+    ],
+    "price": 15,
+    "imageUrl": "/assets/7b8c9d0e-1f2a-4b3c-9d4e-5f6a7b8ecc26.jpg",
+    "postedAt": "2025-10-29T11:00:00.000Z"
+  },
+  "0e1f2a3b-4c5d-4e6f-8a7b-8c9d0e1faa27": {
+    "sku": "0e1f2a3b-4c5d-4e6f-8a7b-8c9d0e1faa27",
+    "name": "Vintage travel postcard lot",
+    "description": "Collection of ten assorted vintage travel postcards.",
+    "tags": [
+      "vintage",
+      "paper",
+      "postcards"
+    ],
+    "price": 10,
+    "imageUrl": "/assets/0e1f2a3b-4c5d-4e6f-8a7b-8c9d0e1faa27.jpg",
+    "postedAt": "2025-11-03T03:00:00.000Z"
+  },
+  "3b4c5d6e-7f8a-4b9c-8d0e-1f2a3b4bbb28": {
+    "sku": "3b4c5d6e-7f8a-4b9c-8d0e-1f2a3b4bbb28",
+    "name": "Decorative throw pillow",
+    "description": "Square throw pillow with geometric woven pattern, gently used.",
+    "tags": [
+      "decor",
+      "pillow",
+      "woven"
+    ],
+    "price": 9.5,
+    "imageUrl": "/assets/3b4c5d6e-7f8a-4b9c-8d0e-1f2a3b4bbb28.jpg",
+    "postedAt": "2025-11-02T16:00:00.000Z"
+  },
+  "6e7f8a9b-0c1d-4e2f-9a3b-4c5d6e7cac29": {
+    "sku": "6e7f8a9b-0c1d-4e2f-9a3b-4c5d6e7cac29",
+    "name": "Pair of ceramic salt shakers",
+    "description": "Floral pattern ceramic salt and pepper shakers without stoppers.",
+    "tags": [
+      "kitchen",
+      "ceramic",
+      "seasoning"
+    ],
+    "price": 4.75,
+    "imageUrl": "/assets/6e7f8a9b-0c1d-4e2f-9a3b-4c5d6e7cac29.jpg",
+    "postedAt": "2025-11-05T00:00:00.000Z"
+  },
+  "9b0c1d2e-3f4a-4b5c-8d6e-7f8a9b0cbd30": {
+    "sku": "9b0c1d2e-3f4a-4b5c-8d6e-7f8a9b0cbd30",
+    "name": "Small brass table lamp",
+    "description": "Compact brass table lamp base, shade not included, tested working.",
+    "tags": [
+      "lighting",
+      "lamp",
+      "brass"
+    ],
+    "price": 18,
+    "imageUrl": "/assets/9b0c1d2e-3f4a-4b5c-8d6e-7f8a9b0cbd30.jpg",
+    "postedAt": "2025-10-31T07:00:00.000Z"
+  },
+  "2e3f4a5b-6c7d-4e8f-9a0b-1c2d3e4cce31": {
+    "sku": "2e3f4a5b-6c7d-4e8f-9a0b-1c2d3e4cce31",
+    "name": "Hardcover cookbook",
+    "description": "Used hardcover cookbook with colorful photos and slight spine wear.",
+    "tags": [
+      "books",
+      "cookbook",
+      "kitchen"
+    ],
+    "price": 7,
+    "imageUrl": "/assets/2e3f4a5b-6c7d-4e8f-9a0b-1c2d3e4cce31.jpg",
+    "postedAt": "2025-11-03T11:00:00.000Z"
+  },
+  "5b6c7d8e-9f0a-4b1c-8d2e-3f4a5b6dde32": {
+    "sku": "5b6c7d8e-9f0a-4b1c-8d2e-3f4a5b6dde32",
+    "name": "Vintage embroidery hoop art",
+    "description": "Hand stitched floral embroidery framed in wooden hoop.",
+    "tags": [
+      "decor",
+      "embroidery",
+      "vintage"
+    ],
+    "price": 11.75,
+    "imageUrl": "/assets/5b6c7d8e-9f0a-4b1c-8d2e-3f4a5b6dde32.jpg",
+    "postedAt": "2025-10-29T11:00:00.000Z"
+  },
+  "8e9f0a1b-2c3d-4e5f-9a6b-7c8d9e0eaf33": {
+    "sku": "8e9f0a1b-2c3d-4e5f-9a6b-7c8d9e0eaf33",
+    "name": "Pair of silver earrings",
+    "description": "Simple dangling silver tone earrings with hook backs.",
+    "tags": [
+      "jewelry",
+      "earrings",
+      "silver"
+    ],
+    "price": 6.5,
+    "imageUrl": "/assets/8e9f0a1b-2c3d-4e5f-9a6b-7c8d9e0eaf33.jpg",
+    "postedAt": "2025-11-03T01:00:00.000Z"
+  },
+  "1b2c3d4e-5e6f-4a7b-8c9d-0e1f2a3fbf34": {
+    "sku": "1b2c3d4e-5e6f-4a7b-8c9d-0e1f2a3fbf34",
+    "name": "Striped cotton kitchen towel",
+    "description": "Used striped cotton dish towel, clean and absorbent.",
+    "tags": [
+      "kitchen",
+      "towel",
+      "cotton"
+    ],
+    "price": 2.25,
+    "postedAt": "2025-11-04T21:00:00.000Z"
+  },
+  "4e5f6a7b-8b9c-4d0e-9f1a-2b3c4d5fcf35": {
+    "sku": "4e5f6a7b-8b9c-4d0e-9f1a-2b3c4d5fcf35",
+    "name": "Wooden rolling pin",
+    "description": "Classic wooden rolling pin with smooth handles and light wear.",
+    "tags": [
+      "kitchen",
+      "baking",
+      "wood"
+    ],
+    "price": 5.75,
+    "imageUrl": "/assets/4e5f6a7b-8b9c-4d0e-9f1a-2b3c4d5fcf35.jpg",
+    "postedAt": "2025-11-06T01:00:00.000Z"
+  },
+  "7b8c9d0e-1e2f-4a3b-9c4d-5e6f7a8ddf36": {
+    "sku": "7b8c9d0e-1e2f-4a3b-9c4d-5e6f7a8ddf36",
+    "name": "Decorative ceramic wall plate",
+    "description": "Round ceramic wall plate with pastoral painted scene.",
+    "tags": [
+      "decor",
+      "ceramic",
+      "wall"
+    ],
+    "price": 10.5,
+    "imageUrl": "/assets/7b8c9d0e-1e2f-4a3b-9c4d-5e6f7a8ddf36.jpg",
+    "postedAt": "2025-11-03T08:00:00.000Z"
+  },
+  "0e1f2a3b-4b5c-4d6e-8f7a-8b9c0d1eef37": {
+    "sku": "0e1f2a3b-4b5c-4d6e-8f7a-8b9c0d1eef37",
+    "name": "Small wooden stool",
+    "description": "Short wooden stool with worn finish and sturdy joints.",
+    "tags": [
+      "furniture",
+      "wood",
+      "stool"
+    ],
+    "price": 15,
+    "imageUrl": "/assets/0e1f2a3b-4b5c-4d6e-8f7a-8b9c0d1eef37.jpg",
+    "postedAt": "2025-11-05T13:00:00.000Z"
+  },
+  "3b4c5d6e-7e8f-4a1b-9c2d-5e6f7a8fef38": {
+    "sku": "3b4c5d6e-7e8f-4a1b-9c2d-5e6f7a8fef38",
+    "name": "Pair of glass coasters",
+    "description": "Two square glass drink coasters with frosted pattern.",
+    "tags": [
+      "kitchen",
+      "coasters",
+      "glass"
+    ],
+    "price": 3.5,
+    "imageUrl": "/assets/3b4c5d6e-7e8f-4a1b-9c2d-5e6f7a8fef38.jpg",
+    "postedAt": "2025-11-05T02:00:00.000Z"
+  },
+  "6e7f8a9b-0b1c-4d2e-9f3a-4b5c6d7faf39": {
+    "sku": "6e7f8a9b-0b1c-4d2e-9f3a-4b5c6d7faf39",
+    "name": "Vintage travel guide book",
+    "description": "Old softcover travel guide with worn cover edges.",
+    "tags": [
+      "books",
+      "travel",
+      "vintage"
+    ],
+    "price": 6,
+    "imageUrl": "/assets/6e7f8a9b-0b1c-4d2e-9f3a-4b5c6d7faf39.jpg",
+    "postedAt": "2025-11-06T07:00:00.000Z"
+  },
+  "9b0c1d2e-3d4e-4f5a-8b6c-7d8e9f0cbf40": {
+    "sku": "9b0c1d2e-3d4e-4f5a-8b6c-7d8e9f0cbf40",
+    "name": "Hand carved wooden spoon",
+    "description": "Rustic hand carved wooden spoon with smooth bowl.",
+    "tags": [
+      "kitchen",
+      "wood",
+      "utensil"
+    ],
+    "price": 4.25,
+    "imageUrl": "/assets/9b0c1d2e-3d4e-4f5a-8b6c-7d8e9f0cbf40.webp",
+    "postedAt": "2025-11-04T21:00:00.000Z"
+  },
+  "2e3f4a5b-6b7c-4d8e-9f0a-1b2c3d4ccf41": {
+    "sku": "2e3f4a5b-6b7c-4d8e-9f0a-1b2c3d4ccf41",
+    "name": "Brass picture frame",
+    "description": "Small brass picture frame with glass pane and stand.",
+    "tags": [
+      "decor",
+      "frame",
+      "brass"
+    ],
+    "price": 7.75,
+    "imageUrl": "/assets/2e3f4a5b-6b7c-4d8e-9f0a-1b2c3d4ccf41.jpg",
+    "postedAt": "2025-11-02T08:00:00.000Z"
+  },
+  "5b6c7d8e-9e0f-4a1b-8c2d-3e4f5a6ddf42": {
+    "sku": "5b6c7d8e-9e0f-4a1b-8c2d-3e4f5a6ddf42",
+    "name": "Vintage ceramic ashtray",
+    "description": "Round ceramic ashtray with retro glaze and slight discoloration.",
+    "tags": [
+      "vintage",
+      "ceramic",
+      "collectible"
+    ],
+    "price": 9.25,
+    "imageUrl": "/assets/5b6c7d8e-9e0f-4a1b-8c2d-3e4f5a6ddf42.jpg",
+    "postedAt": "2025-11-07T10:00:00.000Z"
+  },
+  "8e9f0a1b-2b3c-4d5e-9f6a-7b8c9d0eef43": {
+    "sku": "8e9f0a1b-2b3c-4d5e-9f6a-7b8c9d0eef43",
+    "name": "Decorative wooden wall shelf",
+    "description": "Small wooden wall shelf with two brackets included.",
+    "tags": [
+      "decor",
+      "wood",
+      "shelf"
+    ],
+    "price": 16,
+    "postedAt": "2025-11-04T13:00:00.000Z"
+  },
+  "1b2c3d4e-5d6e-4f7a-8b9c-0d1e2f3faf44": {
+    "sku": "1b2c3d4e-5d6e-4f7a-8b9c-0d1e2f3faf44",
+    "name": "Pair of glass taper holders",
+    "description": "Two clear glass holders for taper candles, minimal wear.",
+    "tags": [
+      "decor",
+      "glass",
+      "candle"
+    ],
+    "price": 5.5,
+    "imageUrl": "/assets/1b2c3d4e-5d6e-4f7a-8b9c-0d1e2f3faf44.jpg",
+    "postedAt": "2025-11-03T12:00:00.000Z"
+  },
+  "4e5f6a7b-8a9b-4c0d-9e1f-2a3b4c5fbf45": {
+    "sku": "4e5f6a7b-8a9b-4c0d-9e1f-2a3b4c5fbf45",
+    "name": "Metal wire fruit basket",
+    "description": "Open metal wire fruit basket suitable for countertop storage.",
+    "tags": [
+      "kitchen",
+      "basket",
+      "metal"
+    ],
+    "price": 7,
+    "imageUrl": "/assets/4e5f6a7b-8a9b-4c0d-9e1f-2a3b4c5fbf45.jpg",
+    "postedAt": "2025-11-04T09:00:00.000Z"
+  },
+  "7b8c9d0e-1d2e-4f3a-9b4c-5d6e7f8ccf46": {
+    "sku": "7b8c9d0e-1d2e-4f3a-9b4c-5d6e7f8ccf46",
+    "name": "Hand knit wool cap",
+    "description": "Warm hand knit wool cap in dark green color.",
+    "tags": [
+      "clothing",
+      "cap",
+      "wool"
+    ],
+    "price": 6.75,
+    "imageUrl": "/assets/7b8c9d0e-1d2e-4f3a-9b4c-5d6e7f8ccf46.jpg",
+    "postedAt": "2025-10-31T05:00:00.000Z"
+  },
+  "0e1f2a3b-4a5b-4c6d-8e7f-8a9b0c1ddf47": {
+    "sku": "0e1f2a3b-4a5b-4c6d-8e7f-8a9b0c1ddf47",
+    "name": "Decorative ceramic planter",
+    "description": "Small ceramic planter with geometric glazed pattern.",
+    "tags": [
+      "garden",
+      "planter",
+      "ceramic"
+    ],
+    "price": 8.5,
+    "imageUrl": "/assets/0e1f2a3b-4a5b-4c6d-8e7f-8a9b0c1ddf47.jpg",
+    "postedAt": "2025-11-07T14:00:00.000Z"
+  },
+  "3b4c5d6e-7d8e-4f9a-8b0c-1d2e3f4eef48": {
+    "sku": "3b4c5d6e-7d8e-4f9a-8b0c-1d2e3f4eef48",
+    "name": "Pair of wooden chopsticks",
+    "description": "Smooth wooden chopsticks with simple carved ends.",
+    "tags": [
+      "kitchen",
+      "utensil",
+      "wood"
+    ],
+    "price": 2,
+    "imageUrl": "/assets/3b4c5d6e-7d8e-4f9a-8b0c-1d2e3f4eef48.jpg",
+    "postedAt": "2025-11-01T12:00:00.000Z"
+  },
+  "6e7f8a9b-0a1b-4c2d-9e3f-4a5b6c7faf49": {
+    "sku": "6e7f8a9b-0a1b-4c2d-9e3f-4a5b6c7faf49",
+    "name": "Vintage glass perfume bottle",
+    "description": "Small decorative glass perfume bottle with stopper.",
+    "tags": [
+      "vintage",
+      "glass",
+      "bottle"
+    ],
+    "price": 12.25,
+    "imageUrl": "/assets/6e7f8a9b-0a1b-4c2d-9e3f-4a5b6c7faf49.jpg",
+    "postedAt": "2025-11-08T08:00:00.000Z"
+  },
+  "9b0c1d2e-3c4d-4e5f-8a6b-7c8d9e0ebf50": {
+    "sku": "9b0c1d2e-3c4d-4e5f-8a6b-7c8d9e0ebf50",
+    "name": "Hand painted wooden box",
+    "description": "Colorful hand painted wooden trinket box with hinged lid.",
+    "tags": [
+      "decor",
+      "wood",
+      "painted"
+    ],
+    "price": 9.75,
+    "imageUrl": "/assets/9b0c1d2e-3c4d-4e5f-8a6b-7c8d9e0ebf50.jpg",
+    "postedAt": "2025-10-30T09:00:00.000Z"
+  },
+  "2e3f4a5b-6a7b-4c8d-9e0f-1a2b3c4ccf51": {
+    "sku": "2e3f4a5b-6a7b-4c8d-9e0f-1a2b3c4ccf51",
+    "name": "Pair of ceramic soup bowls",
+    "description": "Two matching ceramic soup bowls with speckled glaze.",
+    "tags": [
+      "kitchen",
+      "bowls",
+      "ceramic"
+    ],
+    "price": 8,
+    "imageUrl": "/assets/2e3f4a5b-6a7b-4c8d-9e0f-1a2b3c4ccf51.jpg",
+    "postedAt": "2025-11-04T02:00:00.000Z"
+  },
+  "5b6c7d8e-9d0e-4f1a-8b2c-3d4e5f6ddf52": {
+    "sku": "5b6c7d8e-9d0e-4f1a-8b2c-3d4e5f6ddf52",
+    "name": "Decorative metal wall hook",
+    "description": "Single ornate metal wall hook suitable for hanging keys.",
+    "tags": [
+      "decor",
+      "metal",
+      "hook"
+    ],
+    "price": 4.25,
+    "imageUrl": "/assets/5b6c7d8e-9d0e-4f1a-8b2c-3d4e5f6ddf52.jpg",
+    "postedAt": "2025-10-31T03:00:00.000Z"
+  },
+  "8e9f0a1b-2a3b-4c5d-9e7f-1a2b3c4ebf53": {
+    "sku": "8e9f0a1b-2a3b-4c5d-9e7f-1a2b3c4ebf53",
+    "name": "Fleece throw blanket",
+    "description": "Soft medium size fleece throw blanket in gray tone.",
+    "tags": [
+      "textile",
+      "blanket",
+      "fleece"
+    ],
+    "price": 10,
+    "imageUrl": "/assets/8e9f0a1b-2a3b-4c5d-9e7f-1a2b3c4ebf53.jpg",
+    "postedAt": "2025-11-03T06:00:00.000Z"
+  },
+  "1b2c3d4e-5c6d-4e7f-8a9b-0c1d2e3faf54": {
+    "sku": "1b2c3d4e-5c6d-4e7f-8a9b-0c1d2e3faf54",
+    "name": "Vintage ceramic figurine",
+    "description": "Small vintage ceramic figurine of a bird, minor paint wear.",
+    "tags": [
+      "vintage",
+      "figurine",
+      "ceramic"
+    ],
+    "price": 7.5,
+    "imageUrl": "/assets/1b2c3d4e-5c6d-4e7f-8a9b-0c1d2e3faf54.jpg",
+    "postedAt": "2025-11-07T06:00:00.000Z"
+  },
+  "4e5f6a7b-8c9d-4e0f-9a1b-2c3d4e5fbf55": {
+    "sku": "4e5f6a7b-8c9d-4e0f-9a1b-2c3d4e5fbf55",
+    "name": "Leather coin pouch",
+    "description": "Small brown leather coin pouch with snap closure.",
+    "tags": [
+      "accessory",
+      "leather",
+      "pouch"
+    ],
+    "price": 5,
+    "imageUrl": "/assets/4e5f6a7b-8c9d-4e0f-9a1b-2c3d4e5fbf55.jpg",
+    "postedAt": "2025-11-04T11:00:00.000Z"
+  },
+  "7b8c9d0e-1f2a-4b3c-9d4e-5f6a7b8ccf56": {
+    "sku": "7b8c9d0e-1f2a-4b3c-9d4e-5f6a7b8ccf56",
+    "name": "Pair of glass spice jars",
+    "description": "Two small glass spice jars with metal screw lids.",
+    "tags": [
+      "kitchen",
+      "storage",
+      "glass"
+    ],
+    "price": 4.5,
+    "imageUrl": "/assets/7b8c9d0e-1f2a-4b3c-9d4e-5f6a7b8ccf56.jpg",
+    "postedAt": "2025-10-29T15:00:00.000Z"
+  },
+  "0e1f2a3b-4c5d-4e6f-8a7b-8c9d0e1ebf57": {
+    "sku": "0e1f2a3b-4c5d-4e6f-8a7b-8c9d0e1ebf57",
+    "name": "Handmade ceramic coaster",
+    "description": "Single handmade ceramic coaster with abstract glaze.",
+    "tags": [
+      "decor",
+      "coaster",
+      "ceramic"
+    ],
+    "price": 3.25,
+    "imageUrl": "/assets/0e1f2a3b-4c5d-4e6f-8a7b-8c9d0e1ebf57.png",
+    "postedAt": "2025-11-07T20:00:00.000Z"
+  },
+  "3b4c5d6e-7f8a-4b9c-8d0e-1f2a3b4ecf58": {
+    "sku": "3b4c5d6e-7f8a-4b9c-8d0e-1f2a3b4ecf58",
+    "name": "Vintage travel map",
+    "description": "Folded vintage travel map with aged paper and creases.",
+    "tags": [
+      "vintage",
+      "paper",
+      "map"
+    ],
+    "price": 6.25,
+    "imageUrl": "/assets/3b4c5d6e-7f8a-4b9c-8d0e-1f2a3b4ecf58.jpg",
+    "postedAt": "2025-10-31T04:00:00.000Z"
+  },
+  "6e7f8a9b-0c1d-4e2f-9a3b-4c5d6e7ebf59": {
+    "sku": "6e7f8a9b-0c1d-4e2f-9a3b-4c5d6e7ebf59",
+    "name": "Pair of cotton oven mitts",
+    "description": "Two quilted cotton oven mitts with minor discoloration.",
+    "tags": [
+      "kitchen",
+      "mitts",
+      "cotton"
+    ],
+    "price": 5.75,
+    "imageUrl": "/assets/6e7f8a9b-0c1d-4e2f-9a3b-4c5d6e7ebf59.jpg",
+    "postedAt": "2025-11-08T03:00:00.000Z"
+  },
+  "9b0c1d2e-3f4a-4b5c-8d6e-7f8a9b0ccf60": {
+    "sku": "9b0c1d2e-3f4a-4b5c-8d6e-7f8a9b0ccf60",
+    "name": "Wood handled garden trowel",
+    "description": "Used garden trowel with wood handle and minor rust spots.",
+    "tags": [
+      "garden",
+      "tool",
+      "trowel"
+    ],
+    "price": 6,
+    "imageUrl": "/assets/9b0c1d2e-3f4a-4b5c-8d6e-7f8a9b0ccf60.jpg",
+    "postedAt": "2025-11-08T00:00:00.000Z"
+  },
+  "2e3f4a5b-6c7d-4e8f-9a0b-1c2d3e4ebf61": {
+    "sku": "2e3f4a5b-6c7d-4e8f-9a0b-1c2d3e4ebf61",
+    "name": "Decorative glass paperweight",
+    "description": "Round glass paperweight with swirled color interior.",
+    "tags": [
+      "decor",
+      "glass",
+      "desk"
+    ],
+    "price": 8.25,
+    "imageUrl": "/assets/2e3f4a5b-6c7d-4e8f-9a0b-1c2d3e4ebf61.jpg",
+    "postedAt": "2025-10-29T10:00:00.000Z"
+  },
+  "5b6c7d8e-9f0a-4b1c-8d2e-3f4a5b6ecf62": {
+    "sku": "5b6c7d8e-9f0a-4b1c-8d2e-3f4a5b6ecf62",
+    "name": "Pair of ceramic ramekins",
+    "description": "Two white ceramic ramekins for baking, lightly used.",
+    "tags": [
+      "kitchen",
+      "baking",
+      "ceramic"
+    ],
+    "price": 4.25,
+    "imageUrl": "/assets/5b6c7d8e-9f0a-4b1c-8d2e-3f4a5b6ecf62.jpg",
+    "postedAt": "2025-11-07T22:00:00.000Z"
+  },
+  "8e9f0a1b-2c3d-4e5f-9a6b-7c8d9e0ebf63": {
+    "sku": "8e9f0a1b-2c3d-4e5f-9a6b-7c8d9e0ebf63",
+    "name": "Hand spun yarn skein",
+    "description": "One skein of multicolor hand spun wool yarn.",
+    "tags": [
+      "craft",
+      "yarn",
+      "wool"
+    ],
+    "price": 9,
+    "imageUrl": "/assets/8e9f0a1b-2c3d-4e5f-9a6b-7c8d9e0ebf63.jpg",
+    "postedAt": "2025-10-31T10:00:00.000Z"
+  },
+  "1b2c3d4e-5e6f-4a7b-8c9d-0e1f2a3ecf64": {
+    "sku": "1b2c3d4e-5e6f-4a7b-8c9d-0e1f2a3ecf64",
+    "name": "Vintage brass key",
+    "description": "Decorative vintage brass key, suitable for display.",
+    "tags": [
+      "vintage",
+      "brass",
+      "collectible"
+    ],
+    "price": 5,
+    "imageUrl": "/assets/1b2c3d4e-5e6f-4a7b-8c9d-0e1f2a3ecf64.jpg",
+    "postedAt": "2025-11-03T12:00:00.000Z"
+  },
+  "4e5f6a7b-8b9c-4d0e-9f1a-2b3c4d5ebf65": {
+    "sku": "4e5f6a7b-8b9c-4d0e-9f1a-2b3c4d5ebf65",
+    "name": "Pair of cloth napkins",
+    "description": "Two linen blend cloth napkins in muted green.",
+    "tags": [
+      "kitchen",
+      "napkins",
+      "linen"
+    ],
+    "price": 3.5,
+    "imageUrl": "/assets/4e5f6a7b-8b9c-4d0e-9f1a-2b3c4d5ebf65.jpg",
+    "postedAt": "2025-11-05T22:00:00.000Z"
+  },
+  "7b8c9d0e-1e2f-4a3b-9c4d-5e6f7a8ecf66": {
+    "sku": "7b8c9d0e-1e2f-4a3b-9c4d-5e6f7a8ecf66",
+    "name": "Small ceramic teapot",
+    "description": "Single serve ceramic teapot with crackle glaze finish.",
+    "tags": [
+      "kitchen",
+      "teapot",
+      "ceramic"
+    ],
+    "price": 11.5,
+    "imageUrl": "/assets/7b8c9d0e-1e2f-4a3b-9c4d-5e6f7a8ecf66.png",
+    "postedAt": "2025-11-01T02:00:00.000Z"
+  },
+  "0e1f2a3b-4b5c-4d6e-8f7a-8b9c0d1ebf67": {
+    "sku": "0e1f2a3b-4b5c-4d6e-8f7a-8b9c0d1ebf67",
+    "name": "Hand carved wooden bird",
+    "description": "Small hand carved wooden bird figurine with painted details.",
+    "tags": [
+      "decor",
+      "wood",
+      "figurine"
+    ],
+    "price": 7,
+    "imageUrl": "/assets/0e1f2a3b-4b5c-4d6e-8f7a-8b9c0d1ebf67.jpg",
+    "postedAt": "2025-10-31T05:00:00.000Z"
+  },
+  "3b4c5d6e-7e8f-4a1b-9c2d-5e6f7a8ecf68": {
+    "sku": "3b4c5d6e-7e8f-4a1b-9c2d-5e6f7a8ecf68",
+    "name": "Pair of glass dessert cups",
+    "description": "Two clear glass dessert cups with pedestal base.",
+    "tags": [
+      "kitchen",
+      "glass",
+      "dessert"
+    ],
+    "price": 4.75,
+    "imageUrl": "/assets/3b4c5d6e-7e8f-4a1b-9c2d-5e6f7a8ecf68.jpg",
+    "postedAt": "2025-11-05T18:00:00.000Z"
+  },
+  "6e7f8a9b-0b1c-4d2e-9f3a-4b5c6d7ebf69": {
+    "sku": "6e7f8a9b-0b1c-4d2e-9f3a-4b5c6d7ebf69",
+    "name": "Woven straw placemat",
+    "description": "Round woven straw placemat with natural fiber texture.",
+    "tags": [
+      "decor",
+      "table",
+      "woven"
+    ],
+    "price": 3,
+    "imageUrl": "/assets/6e7f8a9b-0b1c-4d2e-9f3a-4b5c6d7ebf69.jpg",
+    "postedAt": "2025-11-01T23:00:00.000Z"
+  },
+  "9b0c1d2e-3d4e-4f5a-8b6c-7d8e9f0ecf70": {
+    "sku": "9b0c1d2e-3d4e-4f5a-8b6c-7d8e9f0ecf70",
+    "name": "Ceramic spice mortar",
+    "description": "Small ceramic mortar with rough interior for grinding.",
+    "tags": [
+      "kitchen",
+      "mortar",
+      "ceramic"
+    ],
+    "price": 5.25,
+    "imageUrl": "/assets/9b0c1d2e-3d4e-4f5a-8b6c-7d8e9f0ecf70.jpg",
+    "postedAt": "2025-11-04T07:00:00.000Z"
+  },
+  "2e3f4a5b-6b7c-4d8e-9f0a-1b2c3d4ebf71": {
+    "sku": "2e3f4a5b-6b7c-4d8e-9f0a-1b2c3d4ebf71",
+    "name": "Hand stitched patchwork pouch",
+    "description": "Colorful patchwork fabric pouch with zipper closure.",
+    "tags": [
+      "accessory",
+      "fabric",
+      "pouch"
+    ],
+    "price": 6,
+    "imageUrl": "/assets/2e3f4a5b-6b7c-4d8e-9f0a-1b2c3d4ebf71.jpg",
+    "postedAt": "2025-10-30T03:00:00.000Z"
+  },
+  "5b6c7d8e-9e0f-4a1b-8c2d-3e4f5a6ecf72": {
+    "sku": "5b6c7d8e-9e0f-4a1b-8c2d-3e4f5a6ecf72",
+    "name": "Vintage metal belt buckle",
+    "description": "Rectangular vintage metal belt buckle with engraved design.",
+    "tags": [
+      "vintage",
+      "metal",
+      "accessory"
+    ],
+    "price": 7.25,
+    "imageUrl": "/assets/5b6c7d8e-9e0f-4a1b-8c2d-3e4f5a6ecf72.jpg",
+    "postedAt": "2025-10-29T13:00:00.000Z"
+  },
+  "8e9f0a1b-2b3c-4d5e-9f6a-7b8c9d0ebf73": {
+    "sku": "8e9f0a1b-2b3c-4d5e-9f6a-7b8c9d0ebf73",
+    "name": "Pair of ceramic coffee cups",
+    "description": "Two ceramic coffee cups with speckled off-white glaze.",
+    "tags": [
+      "kitchen",
+      "cups",
+      "ceramic"
+    ],
+    "price": 5.75,
+    "imageUrl": "/assets/8e9f0a1b-2b3c-4d5e-9f6a-7b8c9d0ebf73.jpg",
+    "postedAt": "2025-11-03T09:00:00.000Z"
+  },
+  "1b2c3d4e-5d6e-4f7a-8b9c-0d1e2f3ecf74": {
+    "sku": "1b2c3d4e-5d6e-4f7a-8b9c-0d1e2f3ecf74",
+    "name": "Decorative glass candy dish",
+    "description": "Small lidded glass candy dish with etched pattern.",
+    "tags": [
+      "decor",
+      "glass",
+      "dish"
+    ],
+    "price": 8,
+    "imageUrl": "/assets/1b2c3d4e-5d6e-4f7a-8b9c-0d1e2f3ecf74.jpg",
+    "postedAt": "2025-11-07T12:00:00.000Z"
+  },
+  "4e5f6a7b-8a9b-4c0d-9e1f-2a3b4c5ebf75": {
+    "sku": "4e5f6a7b-8a9b-4c0d-9e1f-2a3b4c5ebf75",
+    "name": "Handmade clay pendant",
+    "description": "Round handmade clay pendant with abstract painted design.",
+    "tags": [
+      "jewelry",
+      "clay",
+      "pendant"
+    ],
+    "price": 5.5,
+    "imageUrl": "/assets/4e5f6a7b-8a9b-4c0d-9e1f-2a3b4c5ebf75.jpg",
+    "postedAt": "2025-11-02T04:00:00.000Z"
+  },
+  "7b8c9d0e-1d2e-4f3a-9b4c-5d6e7f8ecf76": {
+    "sku": "7b8c9d0e-1d2e-4f3a-9b4c-5d6e7f8ecf76",
+    "name": "Small woven wall hanging",
+    "description": "Mini woven fiber wall hanging with fringe, boho style.",
+    "tags": [
+      "decor",
+      "woven",
+      "wall"
+    ],
+    "price": 9.25,
+    "imageUrl": "/assets/7b8c9d0e-1d2e-4f3a-9b4c-5d6e7f8ecf76.png",
+    "postedAt": "2025-10-31T17:00:00.000Z"
+  },
+  "0e1f2a3b-4a5b-4c6d-8e7f-8a9b0c1ebf77": {
+    "sku": "0e1f2a3b-4a5b-4c6d-8e7f-8a9b0c1ebf77",
+    "name": "Hardcover classic novel",
+    "description": "Used hardcover classic novel with worn dust jacket edges.",
+    "tags": [
+      "books",
+      "novel",
+      "classic"
+    ],
+    "price": 6.5,
+    "imageUrl": "/assets/0e1f2a3b-4a5b-4c6d-8e7f-8a9b0c1ebf77.jpg",
+    "postedAt": "2025-11-02T22:00:00.000Z"
+  },
+  "3b4c5d6e-7d8e-4f9a-8b0c-1d2e3f4ecf78": {
+    "sku": "3b4c5d6e-7d8e-4f9a-8b0c-1d2e3f4ecf78",
+    "name": "Vintage enamel brooch",
+    "description": "Small vintage enamel floral brooch with locking pin.",
+    "tags": [
+      "vintage",
+      "brooch",
+      "jewelry"
+    ],
+    "price": 10.25,
+    "imageUrl": "/assets/3b4c5d6e-7d8e-4f9a-8b0c-1d2e3f4ecf78.jpg",
+    "postedAt": "2025-11-07T00:00:00.000Z"
+  },
+  "6e7f8a9b-0a1b-4c2d-9e3f-4a5b6c7ebf79": {
+    "sku": "6e7f8a9b-0a1b-4c2d-9e3f-4a5b6c7ebf79",
+    "name": "Glass flower bud vase",
+    "description": "Tall slim clear glass bud vase with smooth finish.",
+    "tags": [
+      "decor",
+      "vase",
+      "glass"
+    ],
+    "price": 3.75,
+    "imageUrl": "/assets/6e7f8a9b-0a1b-4c2d-9e3f-4a5b6c7ebf79.jpg",
+    "postedAt": "2025-11-07T10:00:00.000Z"
+  },
+  "9b0c1d2e-3c4d-4e5f-8a6b-7c8d9e0ecf80": {
+    "sku": "9b0c1d2e-3c4d-4e5f-8a6b-7c8d9e0ecf80",
+    "name": "Pair of wooden photo stands",
+    "description": "Two small wooden stands for displaying cards or photos.",
+    "tags": [
+      "decor",
+      "wood",
+      "stand"
+    ],
+    "price": 4.5,
+    "imageUrl": "/assets/9b0c1d2e-3c4d-4e5f-8a6b-7c8d9e0ecf80.jpg",
+    "postedAt": "2025-11-06T14:00:00.000Z"
+  },
+  "2e3f4a5b-6a7b-4c8d-9e0f-1a2b3c4ebf81": {
+    "sku": "2e3f4a5b-6a7b-4c8d-9e0f-1a2b3c4ebf81",
+    "name": "Decorative ceramic leaf dish",
+    "description": "Leaf shaped ceramic dish with green glaze.",
+    "tags": [
+      "decor",
+      "ceramic",
+      "dish"
+    ],
+    "price": 5.25,
+    "imageUrl": "/assets/2e3f4a5b-6a7b-4c8d-9e0f-1a2b3c4ebf81.jpg",
+    "postedAt": "2025-11-03T13:00:00.000Z"
+  },
+  "5b6c7d8e-9d0e-4f1a-8b2c-3d4e5f6ecf82": {
+    "sku": "5b6c7d8e-9d0e-4f1a-8b2c-3d4e5f6ecf82",
+    "name": "Pair of glass sundae cups",
+    "description": "Two flared glass sundae cups with ribbed sides.",
+    "tags": [
+      "kitchen",
+      "glass",
+      "dessert"
+    ],
+    "price": 4.75,
+    "imageUrl": "/assets/5b6c7d8e-9d0e-4f1a-8b2c-3d4e5f6ecf82.jpg",
+    "postedAt": "2025-11-05T12:00:00.000Z"
+  },
+  "8e9f0a1b-2a3b-4c5d-9e7f-1a2b3c4ebf83": {
+    "sku": "8e9f0a1b-2a3b-4c5d-9e7f-1a2b3c4ebf83",
+    "name": "Handwoven cotton belt",
+    "description": "Colorful handwoven cotton belt with metal buckle loop.",
+    "tags": [
+      "clothing",
+      "belt",
+      "woven"
+    ],
+    "price": 6.75,
+    "imageUrl": "/assets/8e9f0a1b-2a3b-4c5d-9e7f-1a2b3c4ebf83.jpg",
+    "postedAt": "2025-11-06T02:00:00.000Z"
+  },
+  "1b2c3d4e-5c6d-4e7f-8a9b-0c1d2e3ecf84": {
+    "sku": "1b2c3d4e-5c6d-4e7f-8a9b-0c1d2e3ecf84",
+    "name": "Decorative glass mason jar",
+    "description": "Clear glass jar with embossed pattern and metal lid.",
+    "tags": [
+      "storage",
+      "glass",
+      "jar"
+    ],
+    "price": 3.5,
+    "imageUrl": "/assets/1b2c3d4e-5c6d-4e7f-8a9b-0c1d2e3ecf84.jpg",
+    "postedAt": "2025-10-30T15:00:00.000Z"
+  },
+  "4e5f6a7b-8c9d-4e0f-9a1b-2c3d4e5ebf85": {
+    "sku": "4e5f6a7b-8c9d-4e0f-9a1b-2c3d4e5ebf85",
+    "name": "Vintage wooden ruler",
+    "description": "Old wooden measuring ruler with faded markings.",
+    "tags": [
+      "vintage",
+      "wood",
+      "tool"
+    ],
+    "price": 4,
+    "imageUrl": "/assets/4e5f6a7b-8c9d-4e0f-9a1b-2c3d4e5ebf85.jpg",
+    "postedAt": "2025-11-01T10:00:00.000Z"
+  },
+  "7b8c9d0e-1f2a-4b3c-9d4e-5f6a7b8ecf86": {
+    "sku": "7b8c9d0e-1f2a-4b3c-9d4e-5f6a7b8ecf86",
+    "name": "Pair of ceramic candle plates",
+    "description": "Two small ceramic plates for pillar candles, glazed finish.",
+    "tags": [
+      "decor",
+      "ceramic",
+      "candle"
+    ],
+    "price": 4.25,
+    "imageUrl": "/assets/7b8c9d0e-1f2a-4b3c-9d4e-5f6a7b8ecf86.jpg",
+    "postedAt": "2025-11-03T16:00:00.000Z"
+  },
+  "0e1f2a3b-4c5d-4e6f-8a7b-8c9d0e1ebf87": {
+    "sku": "0e1f2a3b-4c5d-4e6f-8a7b-8c9d0e1ebf87",
+    "name": "Hand carved wooden fish",
+    "description": "Small hand carved wooden fish figurine with painted scales.",
+    "tags": [
+      "decor",
+      "wood",
+      "figurine"
+    ],
+    "price": 6.25,
+    "imageUrl": "/assets/0e1f2a3b-4c5d-4e6f-8a7b-8c9d0e1ebf87.jpg",
+    "postedAt": "2025-11-01T04:00:00.000Z"
+  },
+  "3b4c5d6e-7f8a-4b9c-8d0e-1f2a3b4ecf88": {
+    "sku": "3b4c5d6e-7f8a-4b9c-8d0e-1f2a3b4ecf88",
+    "name": "Vintage glass soda bottle",
+    "description": "Empty vintage clear glass soda bottle with raised lettering.",
+    "tags": [
+      "vintage",
+      "glass",
+      "bottle"
+    ],
+    "price": 7,
+    "imageUrl": "/assets/3b4c5d6e-7f8a-4b9c-8d0e-1f2a3b4ecf88.jpg",
+    "postedAt": "2025-11-05T01:00:00.000Z"
+  },
+  "6e7f8a9b-0c1d-4e2f-9a3b-4c5d6e7ebf89": {
+    "sku": "6e7f8a9b-0c1d-4e2f-9a3b-4c5d6e7ebf89",
+    "name": "Pair of ceramic snack plates",
+    "description": "Two small ceramic plates with speckled neutral glaze.",
+    "tags": [
+      "kitchen",
+      "plates",
+      "ceramic"
+    ],
+    "price": 5.75,
+    "imageUrl": "/assets/6e7f8a9b-0c1d-4e2f-9a3b-4c5d6e7ebf89.jpg",
+    "postedAt": "2025-11-06T19:00:00.000Z"
+  },
+  "9b0c1d2e-3f4a-4b5c-8d6e-7f8a9b0ccf90": {
+    "sku": "9b0c1d2e-3f4a-4b5c-8d6e-7f8a9b0ccf90",
+    "name": "Hand painted wooden sign",
+    "description": "Mini hand painted wooden sign with rustic lettering.",
+    "tags": [
+      "decor",
+      "wood",
+      "painted"
+    ],
+    "price": 8.5,
+    "imageUrl": "/assets/9b0c1d2e-3f4a-4b5c-8d6e-7f8a9b0ccf90.jpg",
+    "postedAt": "2025-11-05T10:00:00.000Z"
+  },
+  "2e3f4a5b-6c7d-4e8f-9a0b-1c2d3e4ebf91": {
+    "sku": "2e3f4a5b-6c7d-4e8f-9a0b-1c2d3e4ebf91",
+    "name": "Decorative brass bell",
+    "description": "Small brass bell with clear ring and loop handle.",
+    "tags": [
+      "decor",
+      "brass",
+      "bell"
+    ],
+    "price": 6.75,
+    "imageUrl": "/assets/2e3f4a5b-6c7d-4e8f-9a0b-1c2d3e4ebf91.jpg",
+    "postedAt": "2025-10-30T18:00:00.000Z"
+  },
+  "5b6c7d8e-9f0a-4b1c-8d2e-3f4a5b6ecf92": {
+    "sku": "5b6c7d8e-9f0a-4b1c-8d2e-3f4a5b6ecf92",
+    "name": "Pair of glass shot cups",
+    "description": "Two small clear glass shot cups with thick bases.",
+    "tags": [
+      "kitchen",
+      "glass",
+      "cups"
+    ],
+    "price": 3.25,
+    "imageUrl": "/assets/5b6c7d8e-9f0a-4b1c-8d2e-3f4a5b6ecf92.jpg",
+    "postedAt": "2025-11-04T15:00:00.000Z"
+  },
+  "8e9f0a1b-2c3d-4e5f-9a6b-7c8d9e0ebf93": {
+    "sku": "8e9f0a1b-2c3d-4e5f-9a6b-7c8d9e0ebf93",
+    "name": "Hand knit wool headband",
+    "description": "Stretchy wool headband in marled gray pattern.",
+    "tags": [
+      "clothing",
+      "headband",
+      "wool"
+    ],
+    "price": 5.5,
+    "imageUrl": "/assets/8e9f0a1b-2c3d-4e5f-9a6b-7c8d9e0ebf93.jpg",
+    "postedAt": "2025-11-04T00:00:00.000Z"
+  },
+  "1b2c3d4e-5e6f-4a7b-8c9d-0e1f2a3ecf94": {
+    "sku": "1b2c3d4e-5e6f-4a7b-8c9d-0e1f2a3ecf94",
+    "name": "Decorative glass trinket box",
+    "description": "Small clear glass trinket box with hinged lid.",
+    "tags": [
+      "decor",
+      "glass",
+      "storage"
+    ],
+    "price": 7.25,
+    "imageUrl": "/assets/1b2c3d4e-5e6f-4a7b-8c9d-0e1f2a3ecf94.jpg",
+    "postedAt": "2025-11-07T05:00:00.000Z"
+  },
+  "4e5f6a7b-8b9c-4d0e-9f1a-2b3c4d5ebf95": {
+    "sku": "4e5f6a7b-8b9c-4d0e-9f1a-2b3c4d5ebf95",
+    "name": "Vintage crochet doily",
+    "description": "Round handmade crochet doily in off-white cotton thread.",
+    "tags": [
+      "vintage",
+      "textile",
+      "crochet"
+    ],
+    "price": 5,
+    "imageUrl": "/assets/4e5f6a7b-8b9c-4d0e-9f1a-2b3c4d5ebf95.jpg",
+    "postedAt": "2025-11-02T18:00:00.000Z"
+  },
+  "7b8c9d0e-1e2f-4a3b-9c4d-5e6f7a8ecf96": {
+    "sku": "7b8c9d0e-1e2f-4a3b-9c4d-5e6f7a8ecf96",
+    "name": "Pair of ceramic egg cups",
+    "description": "Two small ceramic egg cups with pastel glaze finish.",
+    "tags": [
+      "kitchen",
+      "ceramic",
+      "egg"
+    ],
+    "price": 4.5,
+    "imageUrl": "/assets/7b8c9d0e-1e2f-4a3b-9c4d-5e6f7a8ecf96.jpg",
+    "postedAt": "2025-11-05T00:00:00.000Z"
+  },
+  "0e1f2a3b-4b5c-4d6e-8f7a-8b9c0d1ebf97": {
+    "sku": "0e1f2a3b-4b5c-4d6e-8f7a-8b9c0d1ebf97",
+    "name": "Hand carved wooden heart",
+    "description": "Small hand carved wooden heart token with smooth finish.",
+    "tags": [
+      "decor",
+      "wood",
+      "carved"
+    ],
+    "price": 3.75,
+    "imageUrl": "/assets/0e1f2a3b-4b5c-4d6e-8f7a-8b9c0d1ebf97.jpg",
+    "postedAt": "2025-11-08T08:00:00.000Z"
+  },
+  "3b4c5d6e-7e8f-4a1b-9c2d-5e6f7a8ecf98": {
+    "sku": "3b4c5d6e-7e8f-4a1b-9c2d-5e6f7a8ecf98",
+    "name": "Vintage metal picture hook",
+    "description": "Decorative vintage metal hook for hanging frames.",
+    "tags": [
+      "vintage",
+      "metal",
+      "hook"
+    ],
+    "price": 4.25,
+    "imageUrl": "/assets/3b4c5d6e-7e8f-4a1b-9c2d-5e6f7a8ecf98.jpg",
+    "postedAt": "2025-11-01T10:00:00.000Z"
+  },
+  "6e7f8a9b-0b1c-4d2e-9f3a-4b5c6d7ebf99": {
+    "sku": "6e7f8a9b-0b1c-4d2e-9f3a-4b5c6d7ebf99",
+    "name": "Pair of glass relish dishes",
+    "description": "Two oval clear glass relish dishes with ribbed sides.",
+    "tags": [
+      "kitchen",
+      "glass",
+      "serve"
+    ],
+    "price": 5.75,
+    "imageUrl": "/assets/6e7f8a9b-0b1c-4d2e-9f3a-4b5c6d7ebf99.jpg",
+    "postedAt": "2025-11-04T00:00:00.000Z"
+  },
+  "9b0c1d2e-3d4e-4f5a-8b6c-7d8e9f0ec100": {
+    "sku": "9b0c1d2e-3d4e-4f5a-8b6c-7d8e9f0ec100",
+    "name": "Small ceramic incense holder",
+    "description": "Round ceramic incense holder with center hole and glaze.",
+    "tags": [
+      "decor",
+      "ceramic",
+      "incense"
+    ],
+    "price": 4,
+    "postedAt": "2025-11-02T07:00:00.000Z"
+  }
+}
